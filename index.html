@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soniya's Portfolio - Computer Engineer</title>
+    <!-- Load Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind to use Inter font and new Teal colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        // New Smart Color Scheme: Teal and Dark Teal
+                        'primary': '#0D9488', // Teal 600 - Main accent color
+                        'secondary': '#0F766E', // Teal 700 - Darker hover/secondary color
+                        'background': '#f9fafb', // Gray-50 - Clean background
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Smooth scrolling for single-page navigation */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="font-sans bg-background text-gray-800">
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav class="flex items-center justify-between h-16">
+                <a href="#home" class="text-2xl font-extrabold text-primary tracking-tight">Afroja Soniya</a>
+                <div class="flex space-x-4">
+                    <a href="#home" class="text-gray-600 hover:text-primary transition duration-150 ease-in-out font-medium rounded-lg px-3 py-2">Home</a>
+                    <a href="#education" class="text-gray-600 hover:text-primary transition duration-150 ease-in-out font-medium rounded-lg px-3 py-2">Education</a>
+                    <a href="#contact" class="text-gray-600 hover:text-primary transition duration-150 ease-in-out font-medium rounded-lg px-3 py-2">Contact</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+
+        <!-- 1. HOME/HERO SECTION -->
+        <section id="home" class="py-16 md:py-24 bg-white rounded-xl shadow-lg mb-12 flex flex-col md:flex-row items-center md:items-start p-8 md:p-12">
+            <div class="md:w-1/3 flex justify-center md:justify-start mb-6 md:mb-0">
+                <!-- Profile Image Placeholder -->
+                <!-- Placeholder text updated to Soniya's initials -->
+                <img src="https://placehold.co/200x200/0D9488/ffffff?text=MAS"
+                     onerror="this.onerror=null; this.src='https://placehold.co/200x200/0D9488/ffffff?text=MAS';"
+                     alt="Most. Afroja Akther Soniya's Profile Picture"
+                     class="w-40 h-40 object-cover rounded-full ring-4 ring-primary ring-offset-4 shadow-xl"
+                >
+            </div>
+            <div class="md:w-2/3 text-center md:text-left">
+                <!-- Name updated -->
+                <h1 class="text-5xl md:text-6xl font-extrabold text-gray-900 leading-tight mb-4">
+                    Hello, I am <span class="text-primary">Soniya.</span>
+                </h1>
+                <!-- Title updated based on resume -->
+                <h2 class="text-2xl font-semibold text-gray-700 mb-6">A Computer Engineering Professional.</h2>
+                <!-- Generic introductory text related to her objective -->
+                <p class="text-lg text-gray-500 max-w-lg md:max-w-none mx-auto md:mx-0">
+                    I am seeking a competitive and challenging platform where my knowledge, creativity, and learning abilities can be utilized to constantly deliver solutions and achieve successful outcomes.
+                </p>
+                <div class="mt-8">
+                    <a href="#contact" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-full shadow-sm text-white bg-primary hover:bg-secondary transition duration-150 ease-in-out transform hover:scale-105">
+                        Contact Me &rarr;
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. ABOUT/EDUCATION SECTION -->
+        <section id="education" class="py-12 md:py-16">
+            <h2 class="text-4xl font-bold text-gray-900 mb-10 text-center">About Me & Background</h2>
+
+            <div class="bg-white rounded-xl shadow-lg p-8 md:p-12 grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+                <!-- Career Objective as Philosophy -->
+                <div class="lg:col-span-1 border-b lg:border-r lg:border-b-0 pb-6 lg:pb-0 lg:pr-8">
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-4">Career Objective</h3>
+                    <p class="text-gray-600 mb-4">
+                        To discover myself in competitive, challenging and successful platform using my knowledge, intellectuals, creativity and learning etc.
+                    </p>
+                    <p class="text-gray-600">
+                        Where I could constantly learn and successfully deliver solution to problems with responsibility and where my skills and abilities will be fully utilized.
+                    </p>
+                </div>
+
+                <!-- Education/Timeline Column -->
+                <div class="lg:col-span-2">
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-6">Educational Qualifications</h3>
+                    
+                    <!-- Education Entry 1: Diploma-in-Computer Engineering -->
+                    <div class="flex items-start mb-6">
+                        <div class="flex-shrink-0 w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white font-bold text-xl mr-4 mt-1 shadow-md">
+                            D
+                        </div>
+                        <div>
+                            <p class="text-xl font-bold text-gray-900">Diploma-in-Computer Engineering</p>
+                            <p class="text-primary font-medium">Chattogram Polytechnic Institute (BTEB)</p>
+                            <p class="text-sm text-gray-500">2016 — 2019</p>
+                            <p class="text-sm text-gray-600 mt-1">
+                                **Result:** CGPA-<span class="font-bold">2.57</span> out of 4.00. Focus on Computer technologies and fundamentals.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Education Entry 2: S.S.C. -->
+                    <div class="flex items-start mb-6">
+                        <div class="flex-shrink-0 w-12 h-12 bg-secondary rounded-full flex items-center justify-center text-white font-bold text-xl mr-4 mt-1 shadow-md">
+                            S
+                        </div>
+                        <div>
+                            <p class="text-xl font-bold text-gray-900">Secondary School Certificate (S.S.C)</p>
+                            <p class="text-primary font-medium">Chittagong Mohila Technical Training Centre (BTEB)</p>
+                            <p class="text-sm text-gray-500">2013</p>
+                            <p class="text-sm text-gray-600 mt-1">
+                                **Group:** Science. **Result:** GPA-<span class="font-bold">4.69</span> out of 5.00.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Education Entry 3: Skills & Languages (Replaced old placeholder) -->
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 w-12 h-12 bg-gray-600 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4 mt-1 shadow-md">
+                            K
+                        </div>
+                        <div>
+                            <p class="text-xl font-bold text-gray-900">Key Skills & Languages</p>
+                            <p class="text-primary font-medium">Computer Literacy & Communication</p>
+                            <p class="text-sm text-gray-500">Proficiency Levels</p>
+                            <ul class="text-sm text-gray-600 mt-1 list-disc list-inside space-y-1">
+                                <li>**Computer:** Ms. Word, Ms. Excel, Ms. PowerPoint & Internet Browsing.</li>
+                                <li>**English:** Good Command on Speaking, Writing & Listening.</li>
+                                <li>**Bangla:** Colloquial Speech.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. CONTACT SECTION -->
+        <section id="contact" class="py-12 md:py-16">
+            <h2 class="text-4xl font-bold text-gray-900 mb-10 text-center">Get in Touch</h2>
+
+            <div class="bg-white rounded-xl shadow-lg p-8 md:p-12 grid grid-cols-1 lg:grid-cols-2 gap-12">
+                
+                <!-- Contact Form -->
+                <div class="lg:pr-8">
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-6">Send Me a Message</h3>
+                    <form action="#" method="POST" class="space-y-4">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                            <input type="text" name="name" id="name" required
+                                   class="mt-1 block w-full rounded-lg border-gray-300 shadow-sm focus:border-primary focus:ring-primary p-3 border">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                            <!-- Placeholder email for professional contact -->
+                            <input type="email" name="email" id="email" required
+                                   class="mt-1 block w-full rounded-lg border-gray-300 shadow-sm focus:border-primary focus:ring-primary p-3 border">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+                            <textarea id="message" name="message" rows="4" required
+                                      class="mt-1 block w-full rounded-lg border-gray-300 shadow-sm focus:border-primary focus:ring-primary p-3 border"></textarea>
+                        </div>
+                        <button type="submit"
+                                class="w-full inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-lg shadow-sm text-white bg-primary hover:bg-secondary transition duration-150 ease-in-out transform hover:scale-[1.02]">
+                            Send Inquiry
+                        </button>
+                    </form>
+                    <!-- Note for the static form -->
+                    <p class="mt-4 text-xs text-gray-500 text-center">Note: This is a static HTML page. This form will not actually send an email without a backend service.</p>
+                </div>
+
+                <!-- Contact Details -->
+                <div class="lg:pl-8 lg:border-l border-t lg:border-t-0 pt-6 lg:pt-0">
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-6">Direct Contact Info</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <!-- Email Icon (Inline SVG) -->
+                            <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-6 4l-4 4-4-4"></path></svg>
+                            <div>
+                                <p class="text-sm font-medium text-gray-700">Email</p>
+                                <!-- Placeholder email address -->
+                                <a href="mailto:soniya.akther.eng@example.com" class="text-lg text-primary hover:underline">soniya.akther.eng@example.com</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <!-- Phone Icon (Inline SVG) -->
+                            <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            <div>
+                                <p class="text-sm font-medium text-gray-700">Phone</p>
+                                <!-- Phone number from resume -->
+                                <a href="tel:+8801994641821" class="text-lg text-primary hover:underline">+880 1994 641821</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Address -->
+                        <div class="flex items-start space-x-4">
+                            <!-- Location Icon (Inline SVG) -->
+                            <svg class="w-6 h-6 text-primary mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            <div class="flex-1">
+                                <p class="text-sm font-medium text-gray-700">Mailing Address</p>
+                                <p class="text-lg text-gray-600">
+                                    C/O- Mohammed Abdul Jalil, Soniya Maa-er Colony, Taltala Forest Gate, Sholoshahar, <span class="text-primary font-medium">Chattogram.</span>
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Social Media Links -->
+                        <div class="pt-4">
+                            <p class="text-sm font-medium text-gray-700 mb-2">Connect with me</p>
+                            <div class="flex space-x-4">
+                                <a href="#" target="_blank" class="text-primary hover:text-secondary transition duration-150 ease-in-out">
+                                    <img src="https://placehold.co/24x24/ffffff/0D9488?text=Li" alt="LinkedIn" class="w-6 h-6">
+                                </a>
+                                <a href="#" target="_blank" class="text-primary hover:text-secondary transition duration-150 ease-in-out">
+                                    <img src="https://placehold.co/24x24/ffffff/0D9488?text=Tw" alt="Twitter" class="w-6 h-6">
+                                </a>
+                                <a href="#" target="_blank" class="text-primary hover:text-secondary transition duration-150 ease-in-out">
+                                    <img src="https://placehold.co/24x24/ffffff/0D9488?text=Gh" alt="GitHub" class="w-6 h-6">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 mt-12">
+        <div class="max-w-6xl mx-auto py-8 px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-gray-500 text-sm">
+                &copy; 2025 Most. Afroja Akther Soniya. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
+Afroza@12345
